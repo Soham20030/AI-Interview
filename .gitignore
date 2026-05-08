@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js / Vite
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+dist-ssr/
+*.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Databases
+*.db
+*.sqlite3
+interview_system.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.settings/
+
+# OS Specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project Specific
+backend/temp_audio/
+backend/uploads/
+scratch/
+temp_*/
+*.wav
+*.mp3
+*.m4a
+*.onnx
+*.bin
+*.pkl
+models/
